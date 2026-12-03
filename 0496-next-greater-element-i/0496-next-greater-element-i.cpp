@@ -2,20 +2,21 @@ class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
         vector<int> ans(nums1.size());
-        int val = 0;
-        for (int i = 0; i < nums1.size(); i++){
-            int k = -1;
-            for (int j = 0; j < nums2.size(); j++){
-                if (nums1[i] == nums2[j]){
-                    for (int p = j + 1; p < nums2.size(); p++){
-                        if (nums2[j] < nums2[p]){
-                            k = nums2[p];
-                            break;
-                        }
-                    }
-                }         
+        for(int i = 0; i < nums1.size(); i++){
+            int j = 0;
+            while(j < nums2.size() && nums1[i] != nums2[j]) {
+                j++;
             }
-            ans[val++] = k;     
+
+            while (j < nums2.size() && nums2[j] <= nums1[i]){
+                j++;
+            }
+            if (j == nums2.size()){
+                ans[i] = -1;
+            }
+            else {
+                ans[i] = nums2[j];
+            }
         }
         return ans;
     }
