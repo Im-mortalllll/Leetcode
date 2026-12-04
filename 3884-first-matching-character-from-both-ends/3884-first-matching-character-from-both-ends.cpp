@@ -1,11 +1,15 @@
 class Solution {
 public:
     int firstMatchingIndex(string s) {
-        for (int i = 0; i < s.size()/2 + 1; i++){
-            if (s[i] == s[s.size()-i-1]){
+        int n = s.size();
+        int i = 0;
+        int j = n-1;
+        while (i < j && s[i] != s[j]){
+            if (s[i] == s[j])
                 return i;
-            }
+            j--;
+            i++;
         }
-        return -1;
+        return s[i] == s[j] ? i : -1;
     }
 };
