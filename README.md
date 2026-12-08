@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Im-mortalllll/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Im-mortalllll/Leetcode/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/Im-mortalllll/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [0991-broken-calculator](https://github.com/Im-mortalllll/Leetcode/tree/master/0991-broken-calculator) |
 | [1140-stone-game-ii](https://github.com/Im-mortalllll/Leetcode/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Im-mortalllll/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1406-stone-game-iii](https://github.com/Im-mortalllll/Leetcode/tree/master/1406-stone-game-iii) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0826-most-profit-assigning-work](https://github.com/Im-mortalllll/Leetcode/tree/master/0826-most-profit-assigning-work) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Im-mortalllll/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0976-largest-perimeter-triangle](https://github.com/Im-mortalllll/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [0991-broken-calculator](https://github.com/Im-mortalllll/Leetcode/tree/master/0991-broken-calculator) |
 | [1386-cinema-seat-allocation](https://github.com/Im-mortalllll/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Im-mortalllll/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1927-sum-game](https://github.com/Im-mortalllll/Leetcode/tree/master/1927-sum-game) |
