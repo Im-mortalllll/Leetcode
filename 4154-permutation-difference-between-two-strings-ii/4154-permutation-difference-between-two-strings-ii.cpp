@@ -4,6 +4,9 @@ public:
         vector<vector<int>>v1(26), v2(26);
         int n = s.size();
         for (int i = 0; i < n; i++){
+            if (s[i] == t[i]){
+                continue;
+            }
             v1[s[i] - 'a'].push_back(i);
             v2[t[i] - 'a'].push_back(i);
         }
