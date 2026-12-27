@@ -1,16 +1,16 @@
 class Solution {
 public:
     long long findPermutationDifference(string s, string t) {
-        map <char, vector<int>> mp1, mp2;
+        vector<vector<int>>v1(26), v2(26);
         int n = s.size();
         for (int i = 0; i < n; i++){
-            mp1[s[i]].push_back(i);
-            mp2[t[i]].push_back(i);
+            v1[s[i] - 'a'].push_back(i);
+            v2[t[i] - 'a'].push_back(i);
         }
         long long ans = 0;
         for (int i = 0; i < 26; i++){
-            for (int j = 0; j < mp1['a' + i].size(); j++){
-                ans += abs(mp1['a' + i][j] - mp2['a' + i][j]);
+            for (int j = 0; j < v1[i].size(); j++){
+                ans += abs(v1[i][j] - v2[i][j]);
             }
         }
         return ans;
