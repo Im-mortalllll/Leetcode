@@ -3,11 +3,7 @@ public:
     long long findPermutationDifference(string s, string t) {
         map <char, vector<int>> mp1, mp2;
         int n = s.size();
-        int count = 0;
         for (int i = 0; i < n; i++){
-            if (mp1.find(s[i]) != mp1.end()){
-                count++;
-            }
             mp1[s[i]].push_back(i);
             mp2[t[i]].push_back(i);
         }
