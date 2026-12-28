@@ -2,27 +2,19 @@ class Solution {
 public:
     int countSubstrings(string s) {
         int ans = 0;
-        int l = 0;
-        int r = 0;
-        while(l < s.length()){
-            r = l;
-            while(r < s.length()){
-                int left = l, right = r;
-                bool pal = true;
-                while (left < right){
-                    if (s[left] != s[right]){
-                        pal = false;
-                        break;
-                    }
-                    left++;
-                    right--;
-                }
-                if (pal) {
-                    ans++;
-                }
-                r++;
+        for (int i = 0; i < s.size(); i++){
+            int j = i;
+            while (i + 1 < s.size() && s[i] == s[i+1]){
+                i++;
             }
-            l++;
+            int k = i;
+            ans += ((k - j + 1) * (k - j + 2)) / 2;
+            i = k;
+            while (j > 0 && k + 1 < s.size() && s[j - 1] == s[k + 1]){
+                ans++;
+                j--;
+                k++;
+            }
         }
         return ans;
     }
