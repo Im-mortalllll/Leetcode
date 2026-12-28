@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Im-mortalllll/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Im-mortalllll/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Im-mortalllll/Leetcode/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/Im-mortalllll/Leetcode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Im-mortalllll/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/Im-mortalllll/Leetcode/tree/master/0735-asteroid-collision) |
 | [0826-most-profit-assigning-work](https://github.com/Im-mortalllll/Leetcode/tree/master/0826-most-profit-assigning-work) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Im-mortalllll/Leetcode/tree/master/0198-house-robber) |
 | [0397-integer-replacement](https://github.com/Im-mortalllll/Leetcode/tree/master/0397-integer-replacement) |
 | [0486-predict-the-winner](https://github.com/Im-mortalllll/Leetcode/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/Im-mortalllll/Leetcode/tree/master/0494-target-sum) |
 | [0650-2-keys-keyboard](https://github.com/Im-mortalllll/Leetcode/tree/master/0650-2-keys-keyboard) |
 | [0678-valid-parenthesis-string](https://github.com/Im-mortalllll/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/Im-mortalllll/Leetcode/tree/master/0877-stone-game) |
@@ -499,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Im-mortalllll/Leetcode/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/Im-mortalllll/Leetcode/tree/master/0079-word-search) |
 | [0093-restore-ip-addresses](https://github.com/Im-mortalllll/Leetcode/tree/master/0093-restore-ip-addresses) |
+| [0494-target-sum](https://github.com/Im-mortalllll/Leetcode/tree/master/0494-target-sum) |
 ## Counting Sort
 |  |
 | ------- |
@@ -636,4 +639,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Im-mortalllll/Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Im-mortalllll/Leetcode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Im-mortalllll/Leetcode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
